@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midnight Control: Overtime!</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #100a13; overflow: hidden; }
+    #game { width: 100%; height: 100%; }
+    #game canvas { image-rendering: pixelated; cursor: none; outline: none; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+
+  <script src="lib/phaser.min.js"></script>
+
+  <!-- core -->
+  <script src="src/core/namespace.js"></script>
+  <script src="src/core/config.js"></script>
+  <script src="src/core/utils.js"></script>
+  <script src="src/data/strings.js"></script>
+  <script src="src/data/assets.js"></script>
+
+  <!-- systems -->
+  <script src="src/systems/PixelFont.js"></script>
+  <script src="src/systems/SoundManager.js"></script>
+  <script src="src/systems/InputController.js"></script>
+  <script src="src/systems/Effects.js"></script>
+  <script src="src/systems/RunStats.js"></script>
+  <script src="src/systems/Arena.js"></script>
+
+  <!-- entities -->
+  <script src="src/entities/Garlic.js"></script>
+  <script src="src/entities/EnemyShot.js"></script>
+  <script src="src/entities/Player.js"></script>
+  <script src="src/entities/Coffin.js"></script>
+  <script src="src/entities/Count.js"></script>
+  <script src="src/entities/Lawyer.js"></script>
+  <script src="src/entities/CountSwarm.js"></script>
+  <script src="src/entities/CountBall.js"></script>
+  <script src="src/entities/Tombstone.js"></script>
+
+  <!-- ui -->
+  <script src="src/ui/Crosshair.js"></script>
+  <script src="src/ui/PaperSheet.js"></script>
+  <script src="src/ui/SpeechBubble.js"></script>
+  <script src="src/ui/Hud.js"></script>
+  <script src="src/ui/BounceCard.js"></script>
+
+  <!-- scenes -->
+  <script src="src/scenes/BootScene.js"></script>
+  <script src="src/scenes/TitleScene.js"></script>
+  <script src="src/scenes/MenuScene.js"></script>
+  <script src="src/scenes/IntroScene.js"></script>
+  <script src="src/scenes/GameScene.js"></script>
+  <script src="src/scenes/PauseScene.js"></script>
+  <script src="src/scenes/TransformScene.js"></script>
+  <script src="src/scenes/ReportScene.js"></script>
+  <script src="src/scenes/OutroScene.js"></script>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
