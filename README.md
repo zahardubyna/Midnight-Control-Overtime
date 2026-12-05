@@ -49,5 +49,5 @@ assets/
 Tuning (speeds, HP, cooldowns) lives in `src/core/config.js`; all text in `src/data/strings.js`.
 
 ## Credits
-- Taras "Receveee" Neschetnyi — dev, art, sound, game design
+- Taras "Reciveee" Neschetnyi — dev, art, sound, game design
 - Zakhar "SteinerD" Dubyna — dev, game design
