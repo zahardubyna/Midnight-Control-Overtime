@@ -1,6 +1,6 @@
 MC.Strings = {
   credits: [
-    { name: ['TARAS "RECEVEEE"', 'NESCHETNYI'], role: ['DEV, ART, SOUND,', 'GAME DESIGN'] },
+    { name: ['TARAS "RECIVEEE"', 'NESCHETNYI'], role: ['DEV, ART, SOUND,', 'GAME DESIGN'] },
     { name: ['ZAKHAR "STEINERD"', 'DUBYNA'], role: ['DEV, GAME DESIGN'] },
   ],
 
