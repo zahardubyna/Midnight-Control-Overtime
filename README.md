@@ -2,8 +2,8 @@
 
 A small rofl-horror boss fight made for the **Harvest** game jam (Hack Club 2026), with the theme: **Bounce Back**.
 
-You are a tired pest-control worker on a midnight call. The "rat" on the top floor of 13 Rebound St.
-turns out to be Count Dracula (twice divorced). He cannot die he just keeps bouncing back.
+You are a tired pest-control worker on a midnight overtime call. The "rat" on the top floor of 13 Rebound St.
+turns out to be Count Dracula (twice divorced). He cannot die he just keeps bouncing back(literally).
 
 ## How "Bounce Back" is in the game
 - Your garlic **ricochets** off the walls, and every bounce adds damage.
