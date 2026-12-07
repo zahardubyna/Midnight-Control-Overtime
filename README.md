@@ -1,6 +1,6 @@
 # Midnight Control: Overtime!
 
-A small roflo-horror boss fight made for the **Harvest** game jam (Hack Club 2026), with the theme: **Bounce Back**.
+A small rofl-horror boss fight made for the **Harvest** game jam (Hack Club 2026), with the theme: **Bounce Back**.
 
 You are a tired pest-control worker on a midnight call. The "rat" on the top floor of 13 Rebound St.
 turns out to be Count Dracula (twice divorced). He cannot die he just keeps bouncing back.
