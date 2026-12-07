@@ -9,7 +9,6 @@ turns out to be Count Dracula (twice divorced). He cannot die he just keeps boun
 - Your garlic **ricochets** off the walls, and every bounce adds damage.
 - The Count **bounces back** after every "death" in a new form.
 - His divorce lawyer **bounces your shots back** (and makes them stronger).
-- Then he splits into a **swarm of mini-Counts** that bounce around the room.
 - He also throws empty bottles that **ricochet off the walls**, just like your garlic.
 - The final form is literally **a ball** — bounce it into the coffin.
 - You bounce back too: die and you respawn at the start of the current form, leaving a tombstone.
